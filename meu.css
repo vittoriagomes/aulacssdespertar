@@ -1,0 +1,20 @@
+h2{
+    color: darkblue;
+}
+
+body{
+background-color: rgba(133, 206, 248, 0.499);
+}
+
+footer{
+    color: rgba(0, 72, 255, 0.674);
+}
+
+.titulo{
+    color: #091b83cc;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border: 0ch;
+    border-radius: 0cqh;
+    text-align: center;
+    font-size: 60%%;
+} 
